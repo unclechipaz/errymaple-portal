@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname, useParams } from "next/navigation";
-import { Facebook, Twitter, Instagram, Linkedin, Mail, Phone, MapPin, ArrowLeft } from "lucide-react";
+import { Facebook, Twitter, Instagram, Linkedin, Mail, Phone, MapPin, ArrowLeft, Landmark } from "lucide-react";
 import { schoolsData, SchoolSlug } from "@/lib/schools-data";
 
 interface FooterProps {
@@ -129,7 +129,7 @@ export default function HighSchoolFooter({ schoolSlug: propSchoolSlug }: FooterP
             </ul>
           </div>
 
-          {/* Column 4: Contact Address */}
+          {/* Column 4: Contact Address & Banking Details */}
           <div className="space-y-6">
             <h3 className="text-white font-bold text-sm uppercase tracking-wider relative pb-2 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-8 after:bg-school-gold">
               Location
@@ -145,6 +145,37 @@ export default function HighSchoolFooter({ schoolSlug: propSchoolSlug }: FooterP
                 </div>
               </li>
             </ul>
+
+            {/* Banking Details */}
+            {schoolInfo.bankDetails && (
+              <div className="pt-2 space-y-3">
+                <h4 className="text-white font-bold text-xs uppercase tracking-wider flex items-center gap-1.5 text-school-gold">
+                  <Landmark className="h-3.5 w-3.5" /> Banking Details
+                </h4>
+                <div className="bg-slate-900/90 border border-slate-800/90 rounded-xl p-3.5 space-y-2 text-xs font-sans">
+                  <div className="flex justify-between items-center border-b border-slate-800/80 pb-1.5">
+                    <span className="text-slate-400 font-medium">Bank:</span>
+                    <span className="font-bold text-white">{schoolInfo.bankDetails.bank}</span>
+                  </div>
+                  <div className="flex justify-between items-center border-b border-slate-800/80 pb-1.5">
+                    <span className="text-slate-400 font-medium">Branch:</span>
+                    <span className="text-slate-200">{schoolInfo.bankDetails.branch}</span>
+                  </div>
+                  <div className="flex justify-between items-center border-b border-slate-800/80 pb-1.5">
+                    <span className="text-slate-400 font-medium">Account Name:</span>
+                    <span className="text-slate-200 font-medium">{schoolInfo.bankDetails.accountName}</span>
+                  </div>
+                  <div className="flex justify-between items-center border-b border-slate-800/80 pb-1.5">
+                    <span className="text-slate-400 font-medium">Account #:</span>
+                    <span className="font-bold text-school-gold font-mono">{schoolInfo.bankDetails.accountNumber}</span>
+                  </div>
+                  <div className="flex justify-between items-center">
+                    <span className="text-slate-400 font-medium">Currency:</span>
+                    <span className="font-bold text-emerald-400">{schoolInfo.bankDetails.currency}</span>
+                  </div>
+                </div>
+              </div>
+            )}
           </div>
 
         </div>

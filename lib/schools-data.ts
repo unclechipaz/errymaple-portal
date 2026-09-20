@@ -65,6 +65,13 @@ export interface SchoolData {
     stem: string;
     leadership: string;
   };
+  bankDetails?: {
+    bank: string;
+    branch: string;
+    accountName: string;
+    accountNumber: string;
+    currency: string;
+  };
 }
 
 export const schoolsData: Record<SchoolSlug, SchoolData> = {
@@ -283,6 +290,13 @@ export const schoolsData: Record<SchoolSlug, SchoolData> = {
       sports: "/images/sports_high.jpg",
       stem: "/images/robotics_high.jpg",
       leadership: "/images/leadership_gallery.png"
+    },
+    bankDetails: {
+      bank: "CABS",
+      branch: "Zvishavane",
+      accountName: "Errymaple High",
+      accountNumber: "1130218406",
+      currency: "USD"
     }
   },
   "junior-school": {
