@@ -561,6 +561,64 @@ export default function Home() {
       </section>
 
 
+      {/* SECTION 5: PORTALS */}
+      <section id="portals" className="py-24 bg-white dark:bg-slate-950 transition-colors relative">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="text-center max-w-2xl mx-auto mb-12 space-y-4"
+          >
+            <h2 className="text-3xl sm:text-5xl font-extrabold text-slate-900 dark:text-white font-serif tracking-tight">
+              Portals
+            </h2>
+            <div className="h-1 w-14 bg-blue-600 mx-auto rounded-full" />
+            <p className="text-slate-600 dark:text-slate-400 text-sm sm:text-base leading-relaxed">
+              Please select the appropriate portal below to{" "}
+              <span className="font-bold text-slate-900 dark:text-white">access school resources.</span>
+            </p>
+          </motion.div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <motion.a
+              href="https://portal.errymaplegroup.ac.zw"
+              target="_blank"
+              rel="noopener noreferrer"
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5 }}
+              className="group flex items-center justify-center gap-6 bg-white dark:bg-slate-900 rounded-xl border border-slate-100 dark:border-slate-800 border-b-4 border-b-blue-600 px-8 py-7 shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
+            >
+              <GraduationCap className="h-9 w-9 text-blue-600 dark:text-blue-400 shrink-0 group-hover:scale-110 transition-transform duration-300" />
+              <div className="h-8 w-px bg-slate-200 dark:bg-slate-700" />
+              <span className="text-lg sm:text-xl font-bold font-serif text-slate-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-school-gold transition-colors">
+                Student E-learning
+              </span>
+            </motion.a>
+
+            <motion.a
+              href="https://staff.errymaplegroup.ac.zw"
+              target="_blank"
+              rel="noopener noreferrer"
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5, delay: 0.1 }}
+              className="group flex items-center justify-center gap-6 bg-white dark:bg-slate-900 rounded-xl border border-slate-100 dark:border-slate-800 border-b-4 border-b-blue-600 px-8 py-7 shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
+            >
+              <Users className="h-9 w-9 text-blue-600 dark:text-blue-400 shrink-0 group-hover:scale-110 transition-transform duration-300" />
+              <div className="h-8 w-px bg-slate-200 dark:bg-slate-700" />
+              <span className="text-lg sm:text-xl font-bold font-serif text-slate-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-school-gold transition-colors">
+                Staff Portal
+              </span>
+            </motion.a>
+          </div>
+        </div>
+      </section>
+
       {/* SECTION 6: NEWS & ACHIEVEMENTS */}
       <section className="py-24 bg-slate-50 dark:bg-slate-900 transition-colors relative">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
