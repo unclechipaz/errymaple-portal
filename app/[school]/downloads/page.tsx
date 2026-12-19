@@ -71,8 +71,12 @@ export default function SchoolDownloads({ params }: PageProps) {
                     {d.name}
                   </h3>
                   <div className="flex items-center space-x-2 text-slate-400 text-xs mt-1">
-                    <span>Size: {d.size}</span>
-                    <span>•</span>
+                    {d.size && (
+                      <>
+                        <span>Size: {d.size}</span>
+                        <span>•</span>
+                      </>
+                    )}
                     <span className="bg-slate-100 dark:bg-white/5 px-2 py-0.5 rounded text-[10px] font-bold uppercase">{d.type}</span>
                   </div>
                 </div>
